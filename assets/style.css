@@ -119,7 +119,7 @@ button { font: inherit; color: inherit; }
 .site-header {
   position: sticky; top: 0; z-index: 60;
   background: var(--bg);
-  background: color-mix(in srgb, var(--bg) 86%, transparent);
+  background: color-mix(in srgb, var(--bg) 95%, transparent);
   -webkit-backdrop-filter: saturate(160%) blur(14px);
   backdrop-filter: saturate(160%) blur(14px);
   border-bottom: 1px solid color-mix(in srgb, var(--line) 78%, transparent);

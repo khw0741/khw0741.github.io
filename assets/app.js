@@ -378,9 +378,10 @@
     if (opts.focus !== false) el.mPanel.focus({ preventScroll: true });
 
     if (opts.push) {
-      history.pushState({ post: id }, '', '#/post/' + id);
+      history.pushState({ post: id, fromPage: true }, '', '#/post/' + id);
     } else if (opts.replace) {
-      history.replaceState({ post: id }, '', '#/post/' + id);
+      var prevState = history.state || {};
+      history.replaceState({ post: id, fromPage: !!prevState.fromPage }, '', '#/post/' + id);
     }
   }
 
@@ -416,7 +417,7 @@
 
   function closeModal() {
     hideModal();
-    if (history.state && history.state.post) {
+    if (history.state && history.state.fromPage) {
       history.back();
     } else if (location.hash.indexOf('#/post/') === 0) {
       history.replaceState(null, '', location.pathname + location.search);
