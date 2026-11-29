@@ -272,13 +272,9 @@ button { font: inherit; color: inherit; }
 .archive { padding: 58px 0 44px; }
 
 .toolbar {
-  position: sticky; top: var(--header-h); z-index: 40;
+  position: relative; z-index: 30;
   display: flex; gap: 12px; align-items: center;
   padding: 12px 0;
-  background: var(--bg);
-  background: color-mix(in srgb, var(--bg) 92%, transparent);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
 }
 
 .search {
