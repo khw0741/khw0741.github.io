@@ -13,7 +13,8 @@
     '경제 뉴스브리핑': 'var(--c-econ)',
     '정치 뉴스브리핑': 'var(--c-pol)',
     '은행권 규제·제도 특보': 'var(--c-bank)',
-    '금융 개념학습': 'var(--c-study)'
+    '금융 개념학습': 'var(--c-study)',
+    '연구기관 리포트': 'var(--c-report)'
   };
 
   var state = {

@@ -25,6 +25,7 @@
   --c-pol: #7d4a8c;
   --c-bank: #a3392b;
   --c-study: #16694f;
+  --c-report: #8a6a1f;
 
   --radius: 16px;
   --radius-sm: 10px;
@@ -59,6 +60,7 @@
   --c-pol: #b58ac9;
   --c-bank: #e28575;
   --c-study: #5cbf9a;
+  --c-report: #d9b25e;
 }
 
 * { box-sizing: border-box; }
@@ -362,6 +364,7 @@ button { font: inherit; color: inherit; }
 [data-color="pol"] { --dot: var(--c-pol); }
 [data-color="bank"] { --dot: var(--c-bank); }
 [data-color="study"] { --dot: var(--c-study); }
+[data-color="report"] { --dot: var(--c-report); }
 
 .result-bar {
   display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
